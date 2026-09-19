@@ -184,23 +184,102 @@ cookieconsent.run({
 
 
 <style>
-.faq-content { max-width: 860px; margin: 0 auto; padding: 36px 0; }
-.faq-item { border-bottom: 1px solid #eee; padding: 16px 0; }
-.faq-item summary { cursor: pointer; font-weight: 600; list-style: none; }
-.faq-item summary::-webkit-details-marker { display: none; }
-.faq-item summary::after { content: "+"; float: right; }
-.faq-item[open] summary::after { content: "–"; }
+.faq-content {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 36px 0;
+}
+.faq-group {
+  margin-bottom: 32px;
+}
+.faq-group-title {
+  margin-bottom: 4px;
+}
+.faq-item {
+  border-bottom: 1px solid #eee;
+  padding: 14px 0;
+}
+.faq-item summary {
+  cursor: pointer;
+  font-weight: 600;
+  list-style: none;
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item summary::after {
+  content: "+";
+  float: right;
+}
+.faq-item[open] summary::after {
+  content: "–";
+}
+.faq-item p {
+  margin-top: 10px;
+}
 </style>
-<div class="faq-content">
-  <details class="faq-item">
-    <summary>Do you ship outside Utrecht?</summary>
-    <p class="brand-subtitle">Free within Utrecht, €6 flat rate elsewhere in the Netherlands. We don't ship outside the Netherlands yet.</p>
-  </details>
-  <details class="faq-item">
-    <summary>How does the keg return work?</summary>
-    <p class="brand-subtitle">...</p>
-  </details>
-</div>
+<div class="lw-section">
+  <div class="faq-content">
+    <h2 class="drinks-title">FAQs</h2>
+    <img class="drinks-emoji" src="images/icons/faq.png" alt="faq">
+    
+     <div class="faq-group">
+      <h3 class="faq-group-title">Drinks</h3>
+
+      <details class="faq-item">
+        <summary>How should I store the drinks?</summary>
+        <p class="brand-subtitle">All the drinks should be kept refrigerated below 7°C.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>How long do they last?</summary>
+        <p class="brand-subtitle">The drinks don't "go off" as such but may increase in sourness and develop more alcohol over time. The best before date on the label is a good guide.</p>
+      </details>
+    </div>
+    
+    <details class="faq-item">
+        <summary>What is kombucha?</summary>
+        <p class="brand-subtitle">Kombucha is fermented black or green tea. More info here.</p>
+      </details>
+    </div>
+    
+    <details class="faq-item">
+        <summary>What is Tepache?</summary>
+        <p class="brand-subtitle">. More info here.</p>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h3 class="faq-group-title">Ordering &amp; Delivery</h3>
+
+      <details class="faq-item">
+        <summary>Do you ship outside Utrecht?</summary>
+        <p class="brand-subtitle">Shipping is free within Gemeente Utrecht and €6 flat rate for the rest of the Netherlands. We don't ship outside the Netherlands yet.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>How does delivery work in Utrecht?</summary>
+        <p class="brand-subtitle">Drinks will be delivered to the door, if no one is at home it will be left in a safe place.</p>
+      </details>
+    </div>
+
+    <div class="faq-group">
+      <h3 class="faq-group-title">Kegs &amp; Deposits</h3>
+
+      <details class="faq-item">
+        <summary>What's the deal with the 4 litre "kegs"?</summary>
+        <p class="brand-subtitle">The brown reusable kegs will be collected on next delivery or when they are empty just send us a message.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>1 litre bottles</summary>
+        <p class="brand-subtitle">The 1 litre bottles have a 25c deposit and are part of the statiegeld system. They can be returned to any participating machine.</p>
+      </details>
+    </div>
+
+  </div>
+  <div class="tagline">Real drinks. No compromise.</div>
+
 
 
 
@@ -610,14 +689,14 @@ cookieconsent.run({
     }
   });
   </script>
-</div> <!-- /content -->
+ <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p><a href="./shipping.html">Shipping</a> · <a href="./about.html">FAQs</a></p>
+<p><a href="./shipping.html">Shipping</a> · <a href="faq.qmd">FAQs</a></p>
 <p>© 2026 Less Wasted · Made with <i class="fa-brands fa-r-project" aria-label="r-project"></i> and <a href="https://quarto.org/"><img src="https://quarto.org/quarto.png" class="img-fluid" alt="Quarto" width="65"></a></p>
 <div class="cookie-consent-footer"><a href="#" id="open_preferences_center">Cookie Preferences</a></div></div>
     <div class="nav-footer-right">
